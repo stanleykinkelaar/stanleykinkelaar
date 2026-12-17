@@ -1,6 +1,6 @@
 ### Hi, I'm Stanley 👋
 
-I'm a developer and co-founder of **[DWK Digital](https://dwkdigital.nl)** in Capelle aan den IJssel, near Rotterdam. Together with Tristen I build web apps for clients, mostly with Laravel, and we run the servers they live on ourselves.
+I'm a developer and co-founder of **[DWK Digital](https://dwkdigital.nl)** in Capelle aan den IJssel, near Rotterdam, which I run together with Tristen. I build our clients' web apps, mostly with Laravel, and I run the servers they live on.
 
 That second part is where most of my open source comes from: when our own setup misses something, I build it and put it here.
 
